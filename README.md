@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/C-Y-P-H-E-R-PRO/C-Y-P-H-E-R-PRO/e247c4474c13322f6128174411decd4ad27cbcd9/assets/vlsi-banner.svg" alt="Arkaprovo — Big ideas. Small silicon. Portfolio-matched charcoal and lime banner with an opening and closing layered chip." width="100%">
 </p>
 
-<p align="center"><strong>B.Tech Student &nbsp; / &nbsp; Technical Intern at Team Sammpaati</strong></p>
+<p align="center"><strong>Final-year Electronics (VLSI) Student &nbsp; / &nbsp; CMOS Layout &amp; Physical Verification</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arkaprovopal"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
@@ -10,11 +10,21 @@
   <a href="https://arkaprovo.vercel.app"><img alt="Visit my portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
 </p>
 
+### Selected CMOS projects
+
+| Project | What I verified |
+| --- | --- |
+| [45 nm CMOS Inverter](https://github.com/C-Y-P-H-E-R-PRO/gpdk45-cmos-inverter) · [Results](https://github.com/C-Y-P-H-E-R-PRO/gpdk45-cmos-inverter/blob/main/docs/post_layout_results.md) | Pegasus DRC/LVS and Quantus extraction. At 1 V, 25 °C and 1 fF, average propagation delay changed from **31.62 to 34.44 ps**. |
+| [45 nm CMOS NAND2](https://arkaprovo.vercel.app/projects/gpdk045-cmos-nand2) | Transistor-level schematic, custom layout, physical verification and post-layout simulation. |
+| [45 nm CMOS NOR2](https://arkaprovo.vercel.app/projects/gpdk045-cmos-nor2) | Custom layout, extracted RC and schematic-to-post-layout timing comparison. |
+
+<p align="center"><a href="https://github.com/C-Y-P-H-E-R-PRO/gpdk45-cmos-inverter"><img src="https://raw.githubusercontent.com/C-Y-P-H-E-R-PRO/gpdk45-cmos-inverter/main/assets/layout.png" alt="My 45 nm CMOS inverter layout in Cadence Virtuoso" width="460"></a></p>
+
 ### Behind the circuits
 
 I'm **Arkaprovo**, a B.Tech student and aspiring VLSI designer. I enjoy understanding how an idea becomes hardware—from logic and transistor behavior to physical layout and verification.
 
-I'm building my foundation in **Verilog, CMOS design, simulation and IC layout**, alongside my technical internship at **Team Sammpaati**. I like asking why a circuit behaves the way it does, then checking the answer through design and simulation.
+I'm building my foundation in **Verilog, CMOS design, simulation and IC layout**, alongside my work with **Team Sammpaati**, Thapar’s student aerospace design team. I like asking why a circuit behaves the way it does, then checking the answer through design and simulation.
 
 > **My focus:** understand the fundamentals, build carefully, and let the results guide the next iteration.
 
